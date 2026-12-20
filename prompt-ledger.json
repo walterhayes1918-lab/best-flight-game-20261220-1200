@@ -1,0 +1,89 @@
+{
+  "build": "best-flight-game-20261220-1200 STORM OR SKY",
+  "entries": [
+    {
+      "id": "bg-lagoon",
+      "kind": "scene",
+      "tool": "Muse media.image_gen",
+      "exact_prompt": "High-detail soft 3D clay cartoon game background, side view, 16:9 wide scene, clay-smooth surfaces, warm directional sunlight, muted warm print-like palette of cream, terracotta, teal and mustard, no fluorescent colors. A sunny turquoise lagoon coast: coral-sand islands with palm trees and a red-and-white striped lighthouse along the bottom third, small wooden docks and moored boats, gentle waves. The upper two-thirds is open sky: bright sunny cumulus clouds on the left half, and on the right third a towering dark slate-blue storm cloud bank with visible rain streaks and one lightning bolt, clearly a dangerous shortcut zone. Keep the center sky mostly clear and readable for a flying plane. No plane, no characters, no text, no letters, no UI, no watermark.",
+      "reference_images": [],
+      "candidates": [
+        {
+          "file": "game/assets/bg-lagoon.jpg",
+          "decision": "kept",
+          "reason": "kept: sunny left vs storm right reads the fork before any UI; center sky clear for plane+rings"
+        }
+      ]
+    },
+    {
+      "id": "bg-canyon",
+      "kind": "scene",
+      "tool": "Muse media.image_gen",
+      "exact_prompt": "High-detail soft 3D clay cartoon game background, side view, 16:9 wide scene, clay-smooth surfaces, muted warm print-like palette, no fluorescent colors. A night canyon: layered terracotta and plum rock mesas and cliff walls rising from the bottom and both sides, a winding teal river far below reflecting moonlight, a small cliff-top mail depot with warm glowing amber windows and a lit windsock, string of warm lanterns along a rope bridge. Deep indigo night sky with a big cream full moon, stars, and one dark storm cloud with a lightning bolt at upper right. Keep the center sky mostly clear and readable for a flying plane. No plane, no characters, no text, no letters, no UI, no watermark.",
+      "reference_images": [],
+      "candidates": [
+        {
+          "file": "game/assets/bg-canyon.jpg",
+          "decision": "kept",
+          "reason": "kept: night biome contrast vs lagoon; depot lanterns give motivated warm light"
+        }
+      ]
+    },
+    {
+      "id": "bg-snow",
+      "kind": "scene",
+      "tool": "Muse media.image_gen",
+      "exact_prompt": "High-detail soft 3D clay cartoon game background, side view, 16:9 wide scene, clay-smooth surfaces, warm low dusk sunlight, muted warm print-like palette of cream, terracotta, pine green and mustard, no fluorescent colors. A snowfield mail village: a cozy red wooden post office with snow-loaded roof and warm glowing windows at left, snow-covered pine trees, a packed-snow runway strip with small amber edge lanterns running across the lower third, stacked wooden mail crates and barrels near a small hangar, soft falling snow, pale peach and lavender dusk sky with gentle clouds. Keep the upper-center sky mostly clear and readable. No plane, no characters, no text, no letters, no UI, no watermark.",
+      "reference_images": [],
+      "candidates": [
+        {
+          "file": "game/assets/bg-snow.jpg",
+          "decision": "kept",
+          "reason": "kept: post office + runway strip sells landing/loading; warm windows vs snow"
+        }
+      ]
+    },
+    {
+      "id": "bg-map",
+      "kind": "scene",
+      "tool": "Muse media.image_gen",
+      "exact_prompt": "High-detail soft 3D clay cartoon game background, top-down painted sea chart, 16:9 wide scene, clay-smooth surfaces, warm directional light, muted warm print-like palette of deep teal sea, cream parchment edges, terracotta and mustard accents, no fluorescent colors. Mostly open textured teal ocean filling the frame with subtle painted waves and currents, a decorative cream parchment coastline vignette only along the very edges and corners, one ornate compass rose in the bottom-left corner, a few tiny decorative islets and a lighthouse only at the far corners. Keep the center 80 percent as open sea so route lines and island markers can be drawn over it. No text, no letters, no numbers, no UI, no watermark.",
+      "reference_images": [],
+      "candidates": [
+        {
+          "file": "game/assets/bg-map.jpg",
+          "decision": "kept",
+          "reason": "kept: open center sea takes 60 route lines + 24 island markers without clutter"
+        }
+      ]
+    },
+    {
+      "id": "hero-plane",
+      "kind": "character",
+      "tool": "Muse media.image_gen",
+      "exact_prompt": "High-detail soft 3D clay cartoon game sprite, exact side view facing right, clay-smooth surfaces, warm directional light, muted warm print-like palette, no fluorescent colors. One chunky mail monoplane with terracotta-red fuselage, cream wings with visible panel lines and rivets, mustard nose cowl, spinning-blur wooden propeller, tail fin with a cream envelope emblem, landing gear with fat tires, wooden mail crates strapped behind the cockpit. The pilot leans out of the open cockpit: huge glossy eyes, enormous exaggerated grin, brown leather aviator helmet with goggles pushed up, long cream scarf streaming dramatically behind in the wind, one gloved hand giving a thumbs-up. Slapstick joyful expression, squashy proportions. The whole plane is centered and fully inside the frame on a completely flat solid warm cream background, no ground, no shadow, no clouds, no text, no letters, no watermark. 16:9 wide image with the plane occupying most of the width.",
+      "reference_images": [],
+      "candidates": [
+        {
+          "file": "game/assets/hero-plane.png",
+          "decision": "kept",
+          "reason": "kept: single candidate; huge eyes + grin + streaming scarf read at 480px; cream bg chroma-keyed to alpha deterministically"
+        }
+      ]
+    },
+    {
+      "id": "pilot",
+      "kind": "character",
+      "tool": "Muse media.image_gen",
+      "exact_prompt": "High-detail soft 3D clay cartoon game character sprite, full body, three-quarter front view, clay-smooth surfaces, warm directional light, muted warm print-like palette, no fluorescent colors. A slapstick mail pilot with huge glossy eyes and an enormous exaggerated open-mouth grin, brown leather aviator helmet with brass goggles pushed up on the forehead, long cream scarf, terracotta flight jacket with cream fur collar, mustard trousers, big brown boots. He is mid-celebration carrying an oversized wooden mail crate stamped with a cream envelope emblem above his head with both arms, knees bent in a funny squash pose, one foot kicked up. Character centered and fully inside the frame on a completely flat solid warm cream background, no ground, no shadow, no props besides the crate, no text, no letters, no watermark. Tall portrait composition.",
+      "reference_images": [],
+      "candidates": [
+        {
+          "file": "game/assets/pilot.png",
+          "decision": "kept",
+          "reason": "kept: single candidate; celebrate/load key pose matches hero pilot identity (helmet, goggles, scarf, jacket)"
+        }
+      ]
+    }
+  ]
+}
